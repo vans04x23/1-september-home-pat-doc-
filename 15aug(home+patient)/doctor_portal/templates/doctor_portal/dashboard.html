@@ -1,0 +1,8 @@
+<h2>Doctor Dashboard</h2>
+<ul>
+  {% for appointment in appointments %}
+    <li>{{ appointment.patient.username }} - {{ appointment.date }} - {{ appointment.symptoms }}</li>
+  {% empty %}
+    <li>No appointments yet</li>
+  {% endfor %}
+</ul>
